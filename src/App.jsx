@@ -48,7 +48,7 @@ const App = () => {
   const count = todo.filter((item) => !item.complete).length;
 
   return (
-    <div>
+    <div className='todo-container'>
       <h2>The Todo App</h2>
       <AddTodoText
         data={data}

@@ -7,6 +7,14 @@
   align-items: center;
 }
 
+.todo-container
+{
+  border:1px solid #55a;
+  padding:1em;
+  border-radius: 14px;
+  box-shadow: 5px 5px 9px rgba(0,0,0,0.4);
+}
+
 .container input {
   border: solid 2px silver;
   border-radius: 7px;
